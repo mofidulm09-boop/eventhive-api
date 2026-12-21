@@ -1,13 +1,6 @@
-import express from 'express';
+import app from './app';
 import { env } from './config/env';
 import { connectDB } from './config/db';
-
-const app = express();
-app.use(express.json());
-
-app.get('/', (_req, res) => {
-  res.json({ success: true, message: 'EventHive API running' });
-});
 
 const start = async (): Promise<void> => {
   await connectDB();
