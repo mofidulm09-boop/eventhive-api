@@ -6,7 +6,7 @@ Built with Node.js, TypeScript, Express 5 and PostgreSQL (native `pg` driver, ra
 
 ## Live Deployment
 
-https://YOUR-APP.vercel.app
+https://eventhive-api-topaz.vercel.app
 
 ## Interview Video
 
