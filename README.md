@@ -10,7 +10,7 @@ https://eventhive-api-topaz.vercel.app
 
 ## Interview Video
 
-https://YOUR-VIDEO-LINK
+https://drive.google.com/drive/folders/15FRpJoL9I0MiIA9Qx-nRFvys4UyHnbZc?usp=drive_link
 
 ## Tech Stack
 
